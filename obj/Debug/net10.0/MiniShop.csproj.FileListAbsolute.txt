@@ -1,0 +1,14 @@
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/MiniShop.GeneratedMSBuildEditorConfig.editorconfig
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/MiniShop.AssemblyInfoInputs.cache
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/MiniShop.AssemblyInfo.cs
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/MiniShop.csproj.CoreCompileInputs.cache
+/home/wunego/Projects/MiniShop/bin/Debug/net10.0/MiniShop
+/home/wunego/Projects/MiniShop/bin/Debug/net10.0/MiniShop.deps.json
+/home/wunego/Projects/MiniShop/bin/Debug/net10.0/MiniShop.runtimeconfig.json
+/home/wunego/Projects/MiniShop/bin/Debug/net10.0/MiniShop.dll
+/home/wunego/Projects/MiniShop/bin/Debug/net10.0/MiniShop.pdb
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/MiniShop.dll
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/refint/MiniShop.dll
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/MiniShop.pdb
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/MiniShop.genruntimeconfig.cache
+/home/wunego/Projects/MiniShop/obj/Debug/net10.0/ref/MiniShop.dll
